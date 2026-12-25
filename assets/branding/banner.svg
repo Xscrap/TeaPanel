@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+<title id="title">TeaPanel</title><desc id="desc">TeaPanel self-hosted TeamSpeak management platform</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A12"/><stop offset=".55" stop-color="#10152A"/><stop offset="1" stop-color="#17102B"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#48B8FF"/><stop offset="1" stop-color="#9B7BFF"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#347BFF" stop-opacity=".26"/><stop offset="1" stop-color="#347BFF" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="44"/></filter>
+</defs>
+<rect width="1600" height="520" rx="34" fill="url(#bg)"/>
+<circle cx="1270" cy="90" r="280" fill="url(#glow)" filter="url(#blur)"/>
+<circle cx="300" cy="520" r="250" fill="url(#glow)" filter="url(#blur)"/>
+<g opacity=".13" stroke="#9BB7FF"><path d="M0 90H1600M0 180H1600M0 270H1600M0 360H1600M0 450H1600"/><path d="M100 0V520M220 0V520M340 0V520M460 0V520M580 0V520M700 0V520M820 0V520M940 0V520M1060 0V520M1180 0V520M1300 0V520M1420 0V520M1540 0V520"/></g>
+<rect x="112" y="126" width="132" height="132" rx="30" fill="#090D18" stroke="#3B75C9" stroke-opacity=".65"/>
+<g transform="translate(126 140) scale(1.04)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+ <path d="M48 5V66M48 5L91 88M91 88H28M21 60L8 88H26" stroke="#4FCBFF" opacity=".45" transform="translate(-3 0)"/>
+ <path d="M48 5V66M48 5L91 88M91 88H28M21 60L8 88H26" stroke="#F5F7FF"/>
+</g>
+<text x="300" y="216" fill="#F5F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="92" font-weight="750" letter-spacing="-3">TeaPanel</text>
+<rect x="305" y="250" width="390" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="305" y="310" fill="#C5D0E8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="31">Self-hosted TeamSpeak management</text>
+<text x="305" y="360" fill="#8492B3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Flask backend  ·  Customer dashboard  ·  Finance  ·  Telegram bot</text>
+<g transform="translate(1120 175)">
+ <rect width="330" height="180" rx="22" fill="#0B1020" stroke="#4D5C91" stroke-opacity=".55"/>
+ <rect x="24" y="25" width="282" height="14" rx="7" fill="#283653"/>
+ <rect x="24" y="60" width="124" height="88" rx="12" fill="#141F39" stroke="#426CB7" stroke-opacity=".5"/>
+ <rect x="164" y="60" width="142" height="38" rx="10" fill="#182746"/>
+ <rect x="164" y="110" width="142" height="38" rx="10" fill="#211D3D"/>
+ <circle cx="45" cy="32" r="4" fill="#63C9FF"/><circle cx="60" cy="32" r="4" fill="#8C7BFF"/>
+</g>
+<text x="112" y="466" fill="#697895" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="3">VERSION 4.0</text>
+</svg>
