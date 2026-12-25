@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="static/logo.svg" alt="TeaPanel logo" width="104" />
+<img src="static/logo.svg?v=2" alt="TeaPanel logo" width="104" />
 
 # TeaPanel
 
@@ -9,7 +9,7 @@
 <img src="assets/branding/banner.svg" alt="TeaPanel — self-hosted TeamSpeak management" width="100%" />
 
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Flask 3.0.3](https://img.shields.io/badge/Flask-3.0.3-000000?logo=flask&logoColor=white)
+![Flask 3.0.3](https://img.shields.io/badge/Flask%203.0.3-000000?logo=flask&logoColor=white)
 ![Version 4.0](https://img.shields.io/badge/version-4.0-7C8CFF)
 ![Storage JSON](https://img.shields.io/badge/storage-JSON-64748B)
 ![License not selected](https://img.shields.io/badge/license-not%20selected-lightgrey)
