@@ -1,0 +1,64 @@
+# ════════════════════════════════════════════════════════════════
+# TeaPanel — .gitignore
+# Runtime data and secrets must never be committed.
+# ════════════════════════════════════════════════════════════════
+
+# ── Environment / secrets ──
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+
+# ── Runtime data (accounts, wallets, ledger, uploads, receipts...) ──
+data/**
+!data/.gitkeep
+
+# ── Logs ──
+logs/
+*.log
+
+# ── Backups ──
+backups/
+*.bak
+*.sqlite
+*.db
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ── Test / coverage / CI artifacts ──
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+coverage.xml
+junit*.xml
+
+# ── Editors / OS ──
+.vscode/
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
