@@ -5,11 +5,11 @@
 <path d="M220 280 L560 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
 <text x="390.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">HTTPS</text>
 <path d="M560 280 L900 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-<text x="730.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">authorized call</text>
+<text x="730.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="13">authorized</text>
 <path d="M900 280 L1220 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
 <text x="1060.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">persist</text>
 <path d="M220 540 L560 540" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-<text x="390.0" y="528.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">signed request</text>
+<text x="385.0" y="528.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="13">signed request</text>
 <path d="M560 540 L900 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
 <text x="730.0" y="398.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">verified call</text>
 <path d="M900 280 L900 540" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>

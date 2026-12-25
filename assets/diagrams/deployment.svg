@@ -3,13 +3,13 @@
 <text x="70" y="78" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">TeaPanel deployment architecture</text>
 <text x="70" y="116" fill="#8E9BB9" font-family="Inter,Arial,sans-serif" font-size="19">Recommended production topology; external services are optional feature dependencies</text>
 <path d="M240 300 L600 300" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-<text x="420.0" y="288.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">browser traffic</text>
+<text x="419.0" y="288.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="12">browser traffic</text>
 <path d="M600 300 L980 220" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
 <text x="790.0" y="248.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">localhost</text>
 <path d="M980 220 L1300 330" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-<text x="1140.0" y="263.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">private storage</text>
+<text x="1085.0" y="296.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="13">private storage</text>
 <path d="M980 440 L1300 330" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
-<text x="1140.0" y="373.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">shared outbox</text>
+<text x="1172.0" y="432.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="13">shared outbox</text>
 <path d="M980 220 L980 440" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
 <text x="980.0" y="318.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">HMAC API</text>
 <rect x="105.0" y="255.0" width="270" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
