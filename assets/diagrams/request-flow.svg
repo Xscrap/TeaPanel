@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img"><title>TeaPanel request and data flow</title><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A12"/><stop offset="1" stop-color="#12172A"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4DBBFF"/><stop offset="1" stop-color="#9B7BFF"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter></defs>
+<rect width="1400" height="760" rx="28" fill="url(#bg)"/>
+<text x="70" y="78" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">TeaPanel request and data flow</text>
+<text x="70" y="116" fill="#8E9BB9" font-family="Inter,Arial,sans-serif" font-size="19">Browser mutations use session/CSRF controls; bot calls use HMAC authentication</text>
+<path d="M220 280 L560 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="390.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">HTTPS</text>
+<path d="M560 280 L900 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="730.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">authorized call</text>
+<path d="M900 280 L1220 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="1060.0" y="268.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">persist</text>
+<path d="M220 540 L560 540" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="390.0" y="528.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">signed request</text>
+<path d="M560 540 L900 280" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="730.0" y="398.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">verified call</text>
+<path d="M900 280 L900 540" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="900.0" y="398.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">enqueue</text>
+<path d="M900 540 L1220 540" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<text x="1060.0" y="528.0" text-anchor="middle" fill="#AEBBE0" font-family="Inter,Arial,sans-serif" font-size="16">deliver</text>
+<rect x="105.0" y="235.0" width="230" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="105.0" y="228.0" width="230" height="104" rx="18" fill="#111B32" stroke="#4778C9" stroke-width="2"/>
+<text x="220" y="275" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Browser</text>
+<text x="220" y="305" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Session + CSRF token</text>
+<rect x="435.0" y="235.0" width="250" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="435.0" y="228.0" width="250" height="104" rx="18" fill="#111B32" stroke="#4778C9" stroke-width="2"/>
+<text x="560" y="275" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Route layer</text>
+<text x="560" y="305" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Auth · validation · roles</text>
+<rect x="775.0" y="235.0" width="250" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="775.0" y="228.0" width="250" height="104" rx="18" fill="#111B32" stroke="#4778C9" stroke-width="2"/>
+<text x="900" y="275" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Core logic</text>
+<text x="900" y="305" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Business rules · audit</text>
+<rect x="1105.0" y="235.0" width="230" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="1105.0" y="228.0" width="230" height="104" rx="18" fill="#111B32" stroke="#4778C9" stroke-width="2"/>
+<text x="1220" y="275" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">JSON files</text>
+<text x="1220" y="305" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Atomic writes · backups</text>
+<rect x="105.0" y="495.0" width="230" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="105.0" y="488.0" width="230" height="104" rx="18" fill="#191B38" stroke="#8976D8" stroke-width="2"/>
+<text x="220" y="535" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Telegram bot</text>
+<text x="220" y="565" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Standalone process</text>
+<rect x="435.0" y="495.0" width="250" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="435.0" y="488.0" width="250" height="104" rx="18" fill="#18223B" stroke="#6E78D6" stroke-width="2"/>
+<text x="560" y="535" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">HMAC API</text>
+<text x="560" y="565" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Signature + freshness</text>
+<rect x="775.0" y="495.0" width="250" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="775.0" y="488.0" width="250" height="104" rx="18" fill="#18223B" stroke="#6E78D6" stroke-width="2"/>
+<text x="900" y="535" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Outbox queue</text>
+<text x="900" y="565" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Pending notifications</text>
+<rect x="1105.0" y="495.0" width="230" height="104" rx="18" fill="#000" opacity=".28" filter="url(#shadow)"/>
+<rect x="1105.0" y="488.0" width="230" height="104" rx="18" fill="#191B38" stroke="#8976D8" stroke-width="2"/>
+<text x="1220" y="535" text-anchor="middle" fill="#F4F7FF" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="700">Telegram API</text>
+<text x="1220" y="565" text-anchor="middle" fill="#A5B2CF" font-family="Inter,Arial,sans-serif" font-size="15">Polling / webhook</text>
+</svg>
