@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="static/logo.svg?v=2" alt="TeaPanel logo" width="104" />
+<img src="https://raw.githubusercontent.com/Xscrap/TeaPanel/3669dfd92c77e01c6e8be505fb544a4833e3c12a/static/logo.svg" alt="TeaPanel logo" width="104" />
 
 # TeaPanel
 
