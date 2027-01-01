@@ -1,2 +1,2 @@
 # وابستگی‌های مستقل ربات TeaPanel — بدون فریم‌ورک سنگین
-python-dotenv==1.0.1
+python-dotenv==1.2.5
